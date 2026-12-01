@@ -24,7 +24,6 @@ app.get("/users/:id", (req, res) => {
         return res.status(404).json({ message: "User not found" });
     }
     res.json(user);
-
 });
 
 app.get("/users", (req, res) => {
